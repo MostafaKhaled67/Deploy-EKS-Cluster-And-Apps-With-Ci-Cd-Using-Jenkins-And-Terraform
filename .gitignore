@@ -1,0 +1,6 @@
+c:\Users\musta\Downloads\jenkins_server_keypairs.pem
+.terraform/
+*.tfstate
+*.tfstate.*
+*.pem
+*.csv
