@@ -3,7 +3,7 @@ module "eks" {
   version = "~> 21.0"
 
   name               = "my-eks-cluster"
-  kubernetes_version = "1.31"
+  kubernetes_version = "1.36"
 
   endpoint_public_access                   = true
   enable_cluster_creator_admin_permissions = true
