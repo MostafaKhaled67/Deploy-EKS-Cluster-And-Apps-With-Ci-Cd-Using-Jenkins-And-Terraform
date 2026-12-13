@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: movie-website
+spec:
+  selector:
+    matchLabels:
+      app: movie-website
+  replicas: 1
+  template:
+    metadata:
+      labels:
+        app: movie-website
+    spec:
+      containers:
+      - name: movie-website
+        image: oshaa123/movie-website:1.0
+        ports:
+        - containerPort: 80
