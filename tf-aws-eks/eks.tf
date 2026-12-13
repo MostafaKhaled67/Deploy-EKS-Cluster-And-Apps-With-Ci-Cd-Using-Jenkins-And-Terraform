@@ -5,6 +5,17 @@ module "eks" {
   name               = "my-eks-cluster"
   kubernetes_version = "1.36"
 
+  addons = {
+    coredns = {}
+    eks-pod-identity-agent = {
+      before_compute = true
+    }
+    kube-proxy = {}
+    vpc-cni = {
+      before_compute = true
+    }
+  }
+
   endpoint_public_access                   = true
   enable_cluster_creator_admin_permissions = true
 
